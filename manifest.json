@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Better Kyara",
-  "version": "1.7",
-  "description": "Cartes manquantes dans la collection, prix, séries, raretés, filtres et améliorations visuelles sur Kyara. Sans actions de jeu automatisées.",
+  "version": "1.8",
+  "description": "Cartes manquantes dans la collection, prix, séries, raretés, filtres et améliorations visuelles sur Kyara.",
   "permissions": [
     "tabs",
     "storage"
